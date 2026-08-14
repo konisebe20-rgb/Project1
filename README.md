@@ -43,6 +43,8 @@ User experience consideration:
 -	Filter options on the shop page to browse by category.
 
 Wireframes: 
+<img width="701" height="420" alt="Screenshot 2026-08-14 223553" src="https://github.com/user-attachments/assets/e789df4d-0fbe-4613-bd9b-0945ee10fa05" />
+
 
        
 
